@@ -1,24 +1,36 @@
-import java.util.Arrays;
 class Solution {
     public int equalPairs(int[][] grid) {
-        int count=0;
 
-        for(int r=0; r<grid.length; r++){
-            for(int c=0; c<grid[r].length;c++){
-                boolean isEqual = true;
+        int n = grid.length;
 
-                for(int i=0; i<grid[r].length; i++){
-                    if(grid[r][i] != grid[i][c]){
-                        isEqual = false;
-                        break;
-                    }
-                }
+        HashMap<List<Integer>, Integer> map = new HashMap<>();
 
-                if(isEqual){
-                    count++;
-                }
+
+        for (int i = 0; i < n; i++) {
+
+            List<Integer> row = new ArrayList<>();
+
+            for (int j = 0; j < n; j++) {
+                row.add(grid[i][j]);
             }
+
+            map.put(row, map.getOrDefault(row, 0) + 1);
         }
+
+        int count = 0;
+
+
+        for (int j = 0; j < n; j++) {
+
+            List<Integer> col = new ArrayList<>();
+
+            for (int i = 0; i < n; i++) {
+                col.add(grid[i][j]);
+            }
+
+            count += map.getOrDefault(col, 0);
+        }
+
         return count;
     }
 }
