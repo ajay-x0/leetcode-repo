@@ -2,19 +2,18 @@
 class Solution {
     public long maxProduct(int[] nums) {
 
-        Arrays.sort(nums);
+        long maxNum = 0;
+        long max2 = 0;
 
-        int n = nums.length;
-
-        long pair1 = (long) nums[0] * nums[1];
-        long pair2 = (long) nums[n-2] * nums[n-1];
-        long pair3 = (long) nums[0] * nums[n-1];
-
-        long maxPair = Math.max(
-            Math.abs(pair1),
-            Math.max(Math.abs(pair2), Math.abs(pair3))
-        );
-
-        return maxPair * 100000;
+        for(int x:nums){
+            long temp = Math.abs((long)x);
+            if(temp > maxNum){
+                max2 = maxNum;
+                maxNum = temp;
+            }else if(temp > max2){
+                max2 = temp;
+            }
+        }
+        return maxNum*max2*100000;
     }
 }
