@@ -10,9 +10,9 @@ class Solution {
             int r = l;
 
             while (r + 1 < n && nums[r] <= nums[r + 1]) {
+                
                 r++;
             }
-
             int length = r - l + 1;
 
             // Case 1: Extend current segment
@@ -20,11 +20,8 @@ class Solution {
 
             // Case 2: Merge previous and current segments
             if (prev > 0) {
-
                 boolean op1 = (prev == 1 || nums[l - 2] <= nums[l]);
-
                 boolean op2 = (length == 1 || nums[l - 1] <= nums[l + 1]);
-
                 if (op1 || op2) {
                     ans = Math.max(ans, prev + length);
                 }
