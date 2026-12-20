@@ -42,6 +42,7 @@ A structured collection of my LeetCode and Data Structures &amp; Algorithms solu
 | [2089-find-target-indices-after-sorting-array](https://github.com/ajay-x0/leetcode-repo/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/ajay-x0/leetcode-repo/tree/master/2094-finding-3-digit-even-numbers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ajay-x0/leetcode-repo/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/ajay-x0/leetcode-repo/tree/master/2104-sum-of-subarray-ranges) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ajay-x0/leetcode-repo/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/ajay-x0/leetcode-repo/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ajay-x0/leetcode-repo/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -457,6 +458,7 @@ A structured collection of my LeetCode and Data Structures &amp; Algorithms solu
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ajay-x0/leetcode-repo/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ajay-x0/leetcode-repo/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ajay-x0/leetcode-repo/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/ajay-x0/leetcode-repo/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ajay-x0/leetcode-repo/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ajay-x0/leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Breadth-First Search
@@ -548,6 +550,7 @@ A structured collection of my LeetCode and Data Structures &amp; Algorithms solu
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ajay-x0/leetcode-repo/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ajay-x0/leetcode-repo/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
