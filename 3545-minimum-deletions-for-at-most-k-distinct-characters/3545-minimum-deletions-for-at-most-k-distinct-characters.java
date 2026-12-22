@@ -12,14 +12,11 @@ class Solution {
             return 0;
         }
 
-        List<Integer> freqs = new ArrayList<>(map.values());
-        Collections.sort(freqs);
-
-        int toRemove = map.size() - k;
-
-        for(int i =0; i<toRemove; i++){
-            result += freqs.get(i);
-        }
-        return result;
+        return map.values()
+                  .stream()
+                  .sorted()
+                  .limit(map.size() - k)
+                  .mapToInt(Integer::intValue)
+                  .sum();
     }
 }
