@@ -202,6 +202,7 @@ A structured collection of my LeetCode and Data Structures &amp; Algorithms solu
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ajay-x0/leetcode-repo/tree/master/0004-median-of-two-sorted-arrays) |
 | [0268-missing-number](https://github.com/ajay-x0/leetcode-repo/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/ajay-x0/leetcode-repo/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/ajay-x0/leetcode-repo/tree/master/1004-max-consecutive-ones-iii) |
 | [1095-find-in-mountain-array](https://github.com/ajay-x0/leetcode-repo/tree/master/1095-find-in-mountain-array) |
 | [1201-ugly-number-iii](https://github.com/ajay-x0/leetcode-repo/tree/master/1201-ugly-number-iii) |
@@ -331,6 +332,7 @@ A structured collection of my LeetCode and Data Structures &amp; Algorithms solu
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ajay-x0/leetcode-repo/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/ajay-x0/leetcode-repo/tree/master/1095-find-in-mountain-array) |
 ## Ternary Search
 |  |
